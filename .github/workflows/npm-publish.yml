@@ -1,5 +1,5 @@
 # This workflow will run tests using node and then publish a package to GitHub Packages when a release is created
-# For more information see: https://github.com/z-ey3eiei/actions/package-aisdkpro
+# For mor e information see: https://github.com/z-ey3eiei/actions/package-aisdkpro
 
 name: Node.js @package-aisdkpro.client
 
